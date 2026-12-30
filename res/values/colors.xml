@@ -35,44 +35,44 @@
     <color name="ambient_light_body_color">#323232</color>
 	
     <!--DT Icon backgorunds-->
-    <color name="dt_notifications_color">@color/red_bg_light</color>
-    <color name="dt_miscellaneous_color">@color/blue_bg_light</color>
+    <color name="dt_notifications_color">@color/md3_accent</color>
+    <color name="dt_miscellaneous_color">@color/md3_accent</color>
 
-    <color name="dt_lockscreen_items_color">@color/green_bg_light</color>
-    <color name="dt_fingerprint_prefs_color">@color/orange_bg_light</color>
+    <color name="dt_lockscreen_items_color">@color/md3_accent</color>
+    <color name="dt_fingerprint_prefs_color">@color/md3_accent</color>
 
-    <color name="dt_buttons_color">@color/purple_bg_light</color>
-    <color name="dt_navigationbar_color">@color/cyan_bg_light</color>
-    <color name="dt_powermenu_color">@color/amber_bg_light</color>
+    <color name="dt_buttons_color">@color/md3_accent</color>
+    <color name="dt_navigationbar_color">@color/md3_accent</color>
+    <color name="dt_powermenu_color">@color/md3_accent</color>
 
-    <color name="dt_battery_options_color">@color/red_bg_light</color>
-    <color name="dt_carrier_label_color">@color/blue_bg_light</color>
-    <color name="dt_clock_options_color">@color/green_bg_light</color>
-    <color name="dt_nusantara_parts_color">@color/orange_bg_light</color>
-    <color name="dt_icon_manager_color">@color/purple_bg_light</color>
-    <color name="dt_quicksettings_color">@color/cyan_bg_light</color>
-    <color name="dt_traffic_color">@color/pink_bg_light</color>
-    <color name="dt_themes_color">@color/pink_bg_light</color>
+    <color name="dt_battery_options_color">@color/md3_accent</color>
+    <color name="dt_carrier_label_color">@color/md3_accent</color>
+    <color name="dt_clock_options_color">@color/md3_accent</color>
+    <color name="dt_nusantara_parts_color">@color/md3_accent</color>
+    <color name="dt_icon_manager_color">@color/md3_accent</color>
+    <color name="dt_quicksettings_color">@color/md3_accent</color>
+    <color name="dt_traffic_color">@color/md3_accent</color>
+    <color name="dt_themes_color">@color/md3_accent</color>
 
     <!--DT Icon foreground tint-->
-    <color name="dt_notifications_icon_tint">@color/red_active</color>
-    <color name="dt_miscellaneous_icon_tint">@color/blue_active</color>
+    <color name="dt_notifications_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_miscellaneous_icon_tint">@color/md3_on_accent</color>
 
-    <color name="dt_lockscreen_items_icon_tint">@color/green_active</color>
-    <color name="dt_fingerprint_prefs_icon_tint">@color/orange_active</color>
+    <color name="dt_lockscreen_items_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_fingerprint_prefs_icon_tint">@color/md3_on_accent</color>
 
-    <color name="dt_buttons_icon_tint">@color/purple_active</color>
-    <color name="dt_navigationbar_icon_tint">@color/cyan_active</color>
-    <color name="dt_powermenu_icon_tint">@color/amber_active</color>
+    <color name="dt_buttons_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_navigationbar_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_powermenu_icon_tint">@color/md3_on_accent</color>
 
-    <color name="dt_battery_options_icon_tint">@color/red_active</color>
-    <color name="dt_carrier_label_icon_tint">@color/blue_active</color>
-    <color name="dt_clock_options_icon_tint">@color/green_active</color>
-    <color name="dt_nusantara_parts_icon_tint">@color/orange_active</color>
-    <color name="dt_icon_manager_icon_tint">@color/purple_active</color>
-    <color name="dt_quicksettings_icon_tint">@color/cyan_active</color>
-    <color name="dt_traffic_icon_tint">@color/pink_active</color>
-    <color name="dt_themes_icon_tint">@color/magenta_active</color>
+    <color name="dt_battery_options_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_carrier_label_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_clock_options_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_nusantara_parts_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_icon_manager_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_quicksettings_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_traffic_icon_tint">@color/md3_on_accent</color>
+    <color name="dt_themes_icon_tint">@color/md3_on_accent</color>
 
     <color name="red_bg_light">#3dcf605a</color>
     <color name="blue_bg_light">#3d2598b9</color>
