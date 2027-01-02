@@ -5,16 +5,15 @@
     android:layout_height="match_parent"
     android:background="@color/md3_surface_bg">
 
-    <!-- Authentic Nusantara 5.8 Top Pill Nav Bar (unified Monet Olive active pill) -->
     <LinearLayout
         android:id="@+id/nad_nav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentTop="true"
-        android:layout_marginStart="14dp"
-        android:layout_marginEnd="14dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
         android:layout_marginTop="8dp"
-        android:layout_marginBottom="10dp"
+        android:layout_marginBottom="0dp"
         android:background="@drawable/md3_du_nav_bg"
         android:orientation="vertical">
 
@@ -25,14 +24,14 @@
             android:elevation="0dp"
             app:corvus_mode="spread"
             android:orientation="horizontal"
-            android:padding="10dp">
+            android:padding="6dp">
 
             <com.dirtyunicorns.tweaks.bottomnav.BubbleToggleView
                 android:id="@+id/system"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 app:corvus_active="true"
-                app:corvus_padding="12dp"
+                app:corvus_padding="10dp"
                 app:corvus_titlePadding="6dp"
                 app:corvus_colorActive="@color/md3_on_accent"
                 app:corvus_colorInactive="@color/md3_text_secondary"
@@ -44,7 +43,7 @@
                 android:id="@+id/lockscreen"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:corvus_padding="12dp"
+                app:corvus_padding="10dp"
                 app:corvus_titlePadding="6dp"
                 app:corvus_colorActive="@color/md3_on_accent"
                 app:corvus_colorInactive="@color/md3_text_secondary"
@@ -56,7 +55,7 @@
                 android:id="@+id/statusbar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:corvus_padding="12dp"
+                app:corvus_padding="10dp"
                 app:corvus_titlePadding="6dp"
                 app:corvus_colorActive="@color/md3_on_accent"
                 app:corvus_colorInactive="@color/md3_text_secondary"
@@ -68,7 +67,7 @@
                 android:id="@+id/hardware"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:corvus_padding="12dp"
+                app:corvus_padding="10dp"
                 app:corvus_titlePadding="6dp"
                 app:corvus_colorActive="@color/md3_on_accent"
                 app:corvus_colorInactive="@color/md3_text_secondary"

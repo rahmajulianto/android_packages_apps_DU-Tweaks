@@ -17,37 +17,27 @@
 package com.dirtyunicorns.tweaks.preferences;
 
 import android.content.Context;
-import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
-import android.graphics.Color;
-import android.os.UserHandle;
-import android.provider.Settings;
 import android.util.AttributeSet;
 import android.view.View;
+
 import androidx.core.content.res.TypedArrayUtils;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceViewHolder;
-import android.widget.ImageView;
 
-import com.android.settingslib.Utils;
 import com.android.settings.R;
-
-import java.util.Random;
 
 public class CategoryPreference extends Preference {
 
     private final View.OnClickListener mClickListener = this::performClick;
 
-    private boolean mAllowDividerAbove;
-    private boolean mAllowDividerBelow;
-    private int mColorRandom;
-    private ImageView mBG;
+    private final boolean mAllowDividerAbove;
+    private final boolean mAllowDividerBelow;
 
     public CategoryPreference(Context context, AttributeSet attrs) {
         super(context, attrs);
 
         TypedArray a = context.obtainStyledAttributes(attrs, R.styleable.Preference);
-
         mAllowDividerAbove = TypedArrayUtils.getBoolean(a, R.styleable.Preference_allowDividerAbove,
                 R.styleable.Preference_allowDividerAbove, false);
         mAllowDividerBelow = TypedArrayUtils.getBoolean(a, R.styleable.Preference_allowDividerBelow,
@@ -61,41 +51,11 @@ public class CategoryPreference extends Preference {
     public void onBindViewHolder(PreferenceViewHolder holder) {
         super.onBindViewHolder(holder);
         holder.itemView.setOnClickListener(mClickListener);
-        final Context context = getContext();
 
         final boolean selectable = isSelectable();
         holder.itemView.setFocusable(selectable);
         holder.itemView.setClickable(selectable);
         holder.setDividerAllowedAbove(mAllowDividerAbove);
         holder.setDividerAllowedBelow(mAllowDividerBelow);
-        mColorRandom = randomColor();
-        mBG = (ImageView) holder.findViewById(R.id.card);
-        setStyleColor(context);
-    }
-
-    private void setStyleColor(Context context) {
-        int nadStyle = Settings.System.getIntForUser(context.getContentResolver(),
-                    Settings.System.NUSANTARA_WINGS_STYLE, 0, UserHandle.USER_CURRENT);
-
-        if (nadStyle == 0) {
-            mBG.setColorFilter(mColorRandom);
-            mBG.setImageTintList(ColorStateList.valueOf(Color.parseColor("#80ffffff")));
-            mBG.setImageResource(R.drawable.card_bg);
-        } else if (nadStyle == 1) {
-            mBG.setColorFilter(Color.TRANSPARENT);
-        } else {
-            mBG.setColorFilter(Utils.getColorAttrDefaultColor(context, android.R.attr.colorAccent));
-            mBG.setImageResource(R.drawable.card_bg);
-            mBG.setImageTintList(ColorStateList.valueOf(Color.parseColor("#80ffffff")));
-        }
-    }
-
-    public int randomColor() {
-        Random r = new Random();
-        float hsl[] = new float[3];
-        hsl[0] = r.nextInt(360);
-        hsl[1] = r.nextFloat() * 0.5f;
-        hsl[2] = r.nextFloat() * 0.6f;
-        return com.android.internal.graphics.ColorUtils.HSLToColor(hsl);
     }
 }

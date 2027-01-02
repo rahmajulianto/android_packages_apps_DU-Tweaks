@@ -18,42 +18,34 @@ package com.dirtyunicorns.tweaks;
 
 import android.app.ActionBar;
 import android.content.Context;
-import android.content.Intent;
 import android.os.Bundle;
-import android.view.Menu;
-import android.view.MenuInflater;
-import android.view.MenuItem;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import androidx.viewpager.widget.ViewPager;
 
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentPagerAdapter;
+import androidx.viewpager.widget.ViewPager;
 
+import com.android.internal.logging.nano.MetricsProto;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 
-import com.android.internal.logging.nano.MetricsProto;
-
-import com.dirtyunicorns.tweaks.fragments.team.TeamActivity;
-import com.dirtyunicorns.tweaks.tabs.Lockscreen;
+import com.dirtyunicorns.tweaks.bottomnav.BubbleNavigationChangeListener;
+import com.dirtyunicorns.tweaks.bottomnav.BubbleNavigationConstraintView;
 import com.dirtyunicorns.tweaks.tabs.Hardware;
+import com.dirtyunicorns.tweaks.tabs.Lockscreen;
 import com.dirtyunicorns.tweaks.tabs.Statusbar;
 import com.dirtyunicorns.tweaks.tabs.System;
-import com.dirtyunicorns.tweaks.bottomnav.BubbleNavigationConstraintView;
-import com.dirtyunicorns.tweaks.bottomnav.BubbleNavigationChangeListener;
 
 public class DirtyTweaks extends SettingsPreferenceFragment {
 
     Context mContext;
     View view;
 
-
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
-
         mContext = getActivity();
         View view = inflater.inflate(R.layout.dirtytweaks, container, false);
 
@@ -62,7 +54,8 @@ public class DirtyTweaks extends SettingsPreferenceFragment {
             actionBar.setTitle(R.string.dirtytweaks_title);
         }
 
-        BubbleNavigationConstraintView bubbleNavigationConstraintView =  (BubbleNavigationConstraintView) view.findViewById(R.id.bottom_navigation_view_constraint);
+        BubbleNavigationConstraintView bubbleNavigationConstraintView =
+                (BubbleNavigationConstraintView) view.findViewById(R.id.bottom_navigation_view_constraint);
         ViewPager viewPager = view.findViewById(R.id.viewpager);
         PagerAdapter mPagerAdapter = new PagerAdapter(getFragmentManager());
         viewPager.setAdapter(mPagerAdapter);
@@ -70,21 +63,20 @@ public class DirtyTweaks extends SettingsPreferenceFragment {
         bubbleNavigationConstraintView.setNavigationChangeListener(new BubbleNavigationChangeListener() {
             @Override
             public void onNavigationChanged(View view, int position) {
-                switch(view.getId()) {
+                switch (view.getId()) {
                     case R.id.system:
                     case R.id.lockscreen:
                     case R.id.statusbar:
                     case R.id.hardware:
-                         viewPager.setCurrentItem(position, true);
-                    break;
-                   }
-               }
-           });
+                        viewPager.setCurrentItem(position, true);
+                        break;
+                }
+            }
+        });
 
         viewPager.addOnPageChangeListener(new ViewPager.OnPageChangeListener() {
             @Override
-            public void onPageScrolled(int i, float v, int i1) {
-            }
+            public void onPageScrolled(int i, float v, int i1) {}
 
             @Override
             public void onPageSelected(int i) {
@@ -92,11 +84,10 @@ public class DirtyTweaks extends SettingsPreferenceFragment {
             }
 
             @Override
-            public void onPageScrollStateChanged(int i) {
-            }
+            public void onPageScrollStateChanged(int i) {}
         });
 
-        setHasOptionsMenu(true);
+        setHasOptionsMenu(false);
         return view;
     }
 
@@ -130,37 +121,15 @@ public class DirtyTweaks extends SettingsPreferenceFragment {
     }
 
     private String[] getTitles() {
-        String titleString[];
-        titleString = new String[]{
+        return new String[]{
                 getString(R.string.bottom_nav_system_title),
                 getString(R.string.bottom_nav_lockscreen_title),
                 getString(R.string.bottom_nav_statusbar_title),
                 getString(R.string.bottom_nav_hardware_title)};
-        return titleString;
-    }
-
-    @Override
-    public void onResume() {
-        super.onResume();
     }
 
     @Override
     public int getMetricsCategory() {
         return MetricsProto.MetricsEvent.DIRTYTWEAKS;
-    }
-
-    @Override
-    public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
-        menu.add(0, 0, 0, R.string.dialog_team_title);
-    }
-
-    @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        if (item.getItemId() == 0) {
-            Intent intent = new Intent(mContext, TeamActivity.class);
-            mContext.startActivity(intent);
-            return true;
-        }
-        return false;
     }
 }

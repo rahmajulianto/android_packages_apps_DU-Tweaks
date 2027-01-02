@@ -35,24 +35,24 @@
     <color name="ambient_light_body_color">#323232</color>
 	
     <!--DT Icon backgorunds-->
-    <color name="dt_notifications_color">@color/md3_accent</color>
-    <color name="dt_miscellaneous_color">@color/md3_accent</color>
+    <color name="dt_notifications_color">#FF3B30</color>
+    <color name="dt_miscellaneous_color">#8E8E93</color>
 
-    <color name="dt_lockscreen_items_color">@color/md3_accent</color>
-    <color name="dt_fingerprint_prefs_color">@color/md3_accent</color>
+    <color name="dt_lockscreen_items_color">#007AFF</color>
+    <color name="dt_fingerprint_prefs_color">#FF2D55</color>
 
-    <color name="dt_buttons_color">@color/md3_accent</color>
-    <color name="dt_navigationbar_color">@color/md3_accent</color>
-    <color name="dt_powermenu_color">@color/md3_accent</color>
+    <color name="dt_buttons_color">#FF9500</color>
+    <color name="dt_navigationbar_color">#30B0C7</color>
+    <color name="dt_powermenu_color">#FF3B30</color>
 
-    <color name="dt_battery_options_color">@color/md3_accent</color>
-    <color name="dt_carrier_label_color">@color/md3_accent</color>
-    <color name="dt_clock_options_color">@color/md3_accent</color>
-    <color name="dt_nusantara_parts_color">@color/md3_accent</color>
-    <color name="dt_icon_manager_color">@color/md3_accent</color>
-    <color name="dt_quicksettings_color">@color/md3_accent</color>
-    <color name="dt_traffic_color">@color/md3_accent</color>
-    <color name="dt_themes_color">@color/md3_accent</color>
+    <color name="dt_battery_options_color">#34C759</color>
+    <color name="dt_carrier_label_color">#34C759</color>
+    <color name="dt_clock_options_color">#5856D6</color>
+    <color name="dt_nusantara_parts_color">#30B0C7</color>
+    <color name="dt_icon_manager_color">#007AFF</color>
+    <color name="dt_quicksettings_color">#007AFF</color>
+    <color name="dt_traffic_color">#FF9500</color>
+    <color name="dt_themes_color">#5856D6</color>
 
     <!--DT Icon foreground tint-->
     <color name="dt_notifications_icon_tint">@color/md3_on_accent</color>

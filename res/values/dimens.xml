@@ -29,8 +29,8 @@
 
     <!-- Dashboard -->
     <dimen name="nad_dashboard_tile_image_size">48.0dip</dimen>
-    <dimen name="nad_dashboard_tile_foreground_image_inset">6.0dip</dimen>
-    <dimen name="nad_dashboard_tile_foreground_image_size">36.0dip</dimen>
+    <dimen name="nad_dashboard_tile_foreground_image_inset">9.0dip</dimen>
+    <dimen name="nad_dashboard_tile_foreground_image_size">30.0dip</dimen>
 
     <!-- FOD icon picker -->
     <dimen name="fod_picker_item_margin">10dp</dimen>
